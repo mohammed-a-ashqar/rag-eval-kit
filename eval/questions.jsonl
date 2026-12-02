@@ -1,0 +1,26 @@
+{"q": "How much does the Team plan cost per month?", "doc": "billing-plans", "answer": "79 USD"}
+{"q": "Which plan includes single sign-on?", "doc": "sso", "answer": "Enterprise"}
+{"q": "How many days do I have to get a full refund?", "doc": "refunds", "answer": "14 days"}
+{"q": "How long until a refund reaches my card?", "doc": "refunds", "answer": "5 to 10 business days"}
+{"q": "What happens to my data after I cancel?", "doc": "cancel", "answer": "kept for 30 days"}
+{"q": "Can I see my API key again after creating it?", "doc": "api-keys", "answer": "only once"}
+{"q": "How fast does revoking an API key take effect?", "doc": "api-keys", "answer": "60 seconds"}
+{"q": "What is the rate limit on the Starter plan?", "doc": "rate-limits", "answer": "100 requests per minute"}
+{"q": "What status code is returned when I hit the rate limit?", "doc": "rate-limits", "answer": "429"}
+{"q": "Which identity protocols are supported for SSO?", "doc": "sso", "answer": "SAML 2.0 and OpenID Connect"}
+{"q": "Can I use SMS codes for 2FA?", "doc": "two-factor", "answer": "not supported"}
+{"q": "I lost my phone, how do I log in with 2FA on?", "doc": "two-factor", "answer": "backup codes"}
+{"q": "How long are backups kept on the Team plan?", "doc": "backups", "answer": "30 days"}
+{"q": "Does restoring a backup overwrite my database?", "doc": "backups", "answer": "never overwrites"}
+{"q": "Can I move my workspace to another region?", "doc": "regions", "answer": "cannot be changed"}
+{"q": "Which regions are available?", "doc": "regions", "answer": "Frankfurt"}
+{"q": "How often are updates posted during an incident?", "doc": "status-incidents", "answer": "every 30 minutes"}
+{"q": "When is a post-incident report published?", "doc": "status-incidents", "answer": "within 5 business days"}
+{"q": "How do I verify a webhook really came from you?", "doc": "webhooks", "answer": "HMAC-SHA256"}
+{"q": "How many times are failed webhooks retried?", "doc": "webhooks", "answer": "8 times"}
+{"q": "Who can manage billing?", "doc": "team-roles", "answer": "Owners"}
+{"q": "What can a Viewer do?", "doc": "team-roles", "answer": "read-only"}
+{"q": "Is there a discount for paying yearly?", "doc": "billing-plans", "answer": "20%"}
+{"q": "How much storage comes with Starter?", "doc": "billing-plans", "answer": "10 GB"}
+{"q": "Do you support Kubernetes GPU autoscaling?", "doc": null, "answer": null}
+{"q": "What is the CEO's phone number?", "doc": null, "answer": null}

@@ -1,0 +1,2 @@
+# Billing plans
+Acme Cloud has three plans. The Starter plan costs 19 USD per month and includes 3 projects and 10 GB of storage. The Team plan costs 79 USD per month, includes 20 projects, 200 GB of storage and role-based access control. The Enterprise plan has custom pricing, single sign-on (SSO), a 99.95% uptime SLA and a dedicated account manager. Annual billing gives a 20% discount on Starter and Team.

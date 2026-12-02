@@ -1,0 +1,6 @@
+numpy
+scikit-learn
+httpx
+pytest
+mlflow  # optional: logs each eval config
+faiss-cpu  # optional: dense index

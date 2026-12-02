@@ -1,0 +1,22 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install numpy scikit-learn httpx pytest
+      - run: pytest -q
+      - name: Offline evaluation (fails the build if quality drops)
+        run: |
+          python -m eval.run_eval
+          python - <<'PY'
+          import json
+          rows = json.load(open("results/results.json"))
+          best = max(r["answer_acc"] for r in rows)
+          refusal = max(r["refusal_acc"] for r in rows)
+          print("best answer_acc", best, "refusal_acc", refusal)
+          assert best >= 0.6 and refusal >= 0.8, "RAG quality regression"
+          PY
